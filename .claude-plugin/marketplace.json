@@ -1,0 +1,14 @@
+{
+  "name": "tgk",
+  "owner": { "name": "Tomas Junnonen" },
+  "description": "Interactive charts, web previews, diagrams, and images inline in Claude Code.",
+  "plugins": [
+    {
+      "name": "tgk",
+      "source": "./",
+      "description": "Live, interactive graphics inline in Claude Code: charts, web pages, HTML, SVGs, and images rendered right in your conversation. Click any view to open it full screen.",
+      "category": "productivity",
+      "keywords": ["graphics", "charts", "echarts", "visualization", "web", "images", "terminal"]
+    }
+  ]
+}

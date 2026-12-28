@@ -1,0 +1,4 @@
+{
+  "description": "Renders interactive charts, web pages, HTML, SVGs, and images inline in Claude Code with full-screen viewing. Adds the show and update tools, the /tgk command, and automatic tgk installation.",
+  "modules": ["./register.tsx"]
+}

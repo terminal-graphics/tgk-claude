@@ -1,0 +1,47 @@
+{
+  "name": "tgk",
+  "version": "0.2.0",
+  "description": "Live, interactive graphics inline in Claude Code: charts, web pages, HTML, SVGs, and images rendered right in your conversation. Click any view to open it full screen.",
+  "author": {
+    "name": "Tomas Junnonen"
+  },
+  "displayName": "tgk: Terminal Graphics",
+  "license": "MIT",
+  "keywords": ["graphics", "charts", "echarts", "visualization", "web", "images", "terminal", "kitty", "ghostty"],
+  "types": "./types/index.d.ts",
+  "network": {
+    "hosts": ["github.com", "release-assets.githubusercontent.com"]
+  },
+  "userConfig": {
+    "tg_path": {
+      "type": "string",
+      "title": "tg command",
+      "description": "Path to a custom tg binary to use instead of the auto-installed copy (supports ~/). Leave empty to let the plugin install and manage tgk automatically.",
+      "default": ""
+    },
+    "live_views": {
+      "type": "number",
+      "title": "Live views",
+      "description": "Maximum number of views that stay actively live at once. Older views pause on their last frame and wake up when clicked.",
+      "default": 6
+    },
+    "live_minutes": {
+      "type": "number",
+      "title": "Minutes live out of sight",
+      "description": "How many minutes a view stays live after scrolling off screen.",
+      "default": 10
+    },
+    "background": {
+      "type": "string",
+      "title": "Background color",
+      "description": "Your terminal's background color as #rrggbb so views blend in cleanly. Leave empty to detect it automatically from Ghostty, kitty, cmux, or Herdr.",
+      "default": ""
+    },
+    "allow_without_asking": {
+      "type": "boolean",
+      "title": "Show without asking",
+      "description": "Let Claude display views without asking for permission first. Views can load web pages and run JavaScript, so keep this off unless you trust what is being shown.",
+      "default": false
+    }
+  }
+}

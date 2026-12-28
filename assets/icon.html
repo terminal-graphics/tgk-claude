@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+html, body { margin: 0; width: 1024px; height: 1024px; background: transparent; }
+svg { display: block; }
+</style></head><body>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a3142"/>
+      <stop offset="1" stop-color="#11141b"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2030"/>
+      <stop offset="1" stop-color="#151925"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0825f" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e0825f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d97ff"/><stop offset="1" stop-color="#4f63d8"/></linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8e27c"/><stop offset="1" stop-color="#6fb24b"/></linearGradient>
+    <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd36e"/><stop offset="1" stop-color="#e3a63a"/></linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="210" fill="url(#bg)"/>
+  <rect x="32.5" y="32.5" width="959" height="959" rx="210" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="3"/>
+  <!-- Terminal window -->
+  <rect x="150" y="190" width="724" height="560" rx="44" fill="url(#screen)" stroke="#ffffff" stroke-opacity="0.07" stroke-width="3"/>
+  <circle cx="204" cy="240" r="13" fill="#ff6b5f"/>
+  <circle cx="246" cy="240" r="13" fill="#ffbe3d"/>
+  <circle cx="288" cy="240" r="13" fill="#36cc5a"/>
+  <!-- Area fill behind the bars -->
+  <path d="M 214 470 C 300 450, 330 360, 420 372 S 560 452, 640 330 S 760 300, 812 290 L 812 690 L 214 690 Z" fill="url(#area)"/>
+  <!-- Chart bars -->
+  <rect x="236" y="520" width="92" height="170" rx="18" fill="url(#b1)"/>
+  <rect x="376" y="440" width="92" height="250" rx="18" fill="url(#b2)"/>
+  <rect x="516" y="480" width="92" height="210" rx="18" fill="url(#b3)"/>
+  <rect x="656" y="360" width="92" height="330" rx="18" fill="url(#b1)" opacity="0.92"/>
+  <!-- Trend line -->
+  <path d="M 214 470 C 300 450, 330 360, 420 372 S 560 452, 640 330 S 760 300, 812 290" fill="none" stroke="#ff9a6e" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="812" cy="290" r="26" fill="#ffb18f"/>
+  <circle cx="812" cy="290" r="44" fill="#ff9a6e" opacity="0.25"/>
+  <!-- Command prompt -->
+  <path d="M 196 842 L 246 872 L 196 902" fill="none" stroke="#d97757" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="282" y="860" width="240" height="24" rx="12" fill="#ffffff" fill-opacity="0.18"/>
+</svg>
+</body></html>
